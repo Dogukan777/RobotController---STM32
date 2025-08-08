@@ -1,0 +1,16 @@
+../Drivers/LCD/st7735.c:88:13:ST7735_Select	1
+../Drivers/LCD/st7735.c:92:6:ST7735_Unselect	1
+../Drivers/LCD/st7735.c:96:13:ST7735_Reset	1
+../Drivers/LCD/st7735.c:102:13:ST7735_WriteCommand	1
+../Drivers/LCD/st7735.c:107:13:ST7735_WriteData	1
+../Drivers/LCD/st7735.c:112:13:ST7735_ExecuteCommandList	5
+../Drivers/LCD/st7735.c:138:13:ST7735_SetAddressWindow	1
+../Drivers/LCD/st7735.c:154:6:ST7735_Init	1
+../Drivers/LCD/st7735.c:163:6:ST7735_DrawPixel	3
+../Drivers/LCD/st7735.c:195:6:ST7735_FillRectangle	7
+../Drivers/LCD/st7735.c:215:6:ST7735_FillRectangleFast	7
+../Drivers/LCD/st7735.c:238:6:ST7735_FillScreen	1
+../Drivers/LCD/st7735.c:242:6:ST7735_FillScreenFast	1
+../Drivers/LCD/st7735.c:246:6:ST7735_DrawImage	5
+../Drivers/LCD/st7735.c:257:6:ST7735_InvertColors	2
+../Drivers/LCD/st7735.c:263:6:ST7735_SetGamma	1

@@ -1,0 +1,21 @@
+14:50:35 **** Incremental Build of configuration Debug for project new2 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I"C:/Users/User/STM32CubeIDE/workspace_1.18.0/Introduction/new2/Drivers/Fonts" -I"C:/Users/User/STM32CubeIDE/workspace_1.18.0/Introduction/new2/Drivers/Fonts" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Drivers/Fonts -I../Drivers/LCD -I../Drivers -I../Drivers/Touch -I../Drivers/XPT2046 -I"C:/Users/User/Desktop/Dersler/4.Sinif/2.Donem/CSE496 Bitirme Projesi/Introduction/new2/Drivers/Fonts" -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'ControlTask':
+../Core/Src/main.c:221:8: warning: unused variable 'buf' [-Wunused-variable]
+  221 |   char buf[16];
+      |        ^~~
+arm-none-eabi-gcc -o "new2.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\User\STM32CubeIDE\workspace_1.18.0\Introduction\new2\STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="new2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: new2.elf
+ 
+arm-none-eabi-size  new2.elf 
+arm-none-eabi-objdump -h -S new2.elf  > "new2.list"
+   text	   data	    bss	    dec	    hex	filename
+ 197180	    104	  22064	 219348	  358d4	new2.elf
+Finished building: default.size.stdout
+ 
+Finished building: new2.list
+ 
+
+14:50:37 Build Finished. 0 errors, 1 warnings. (took 1s.589ms)
+
